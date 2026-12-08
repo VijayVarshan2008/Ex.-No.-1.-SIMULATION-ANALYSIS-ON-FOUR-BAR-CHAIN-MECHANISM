@@ -29,11 +29,6 @@
 <img width="1892" height="287" alt="image" src="https://github.com/user-attachments/assets/12204760-3595-4dd4-ad7f-55c9579b4dc6" />
 
 
-### Name: Ajay Krishnan S
-### Register Number: 26009479
- 
-## RESULT:
-### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
 
 
 
